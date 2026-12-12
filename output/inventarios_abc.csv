@@ -1,0 +1,9 @@
+id_sku,nombre_sku,familia,costo_std_unit,stock_minimo,lead_time_dias,consumo_semestre,consumo_prom_mes,stock_promedio,dias_quiebre_totales,stock_cierre_dic,valor_consumo_mxn,valor_stock_cierre_mxn,rotacion_semestral,doh_dias,pct_valor_acum,clase_abc,estado_inventario
+SKU-03,Caja Corrugada Exportación,Embalaje,14.5,4000,4,51877,8646.166666666666,6168.166666666667,1,5974,752216.5,86623.0,8.41,20.7,19.82,A,Saludable
+SKU-05,Bolsa Laminada 5kg,Empaque Flexible,6.4,9000,8,112008,18668.0,5589.0,27,7199,716851.2,46073.6,20.04,11.6,38.7,A,Quiebre Crítico
+SKU-01,Envase PET 1L Industrial,Envases,4.2,12000,5,136865,22810.833333333332,12642.833333333334,3,12187,574833.0,51185.4,10.83,16.0,53.85,A,Saludable
+SKU-07,Película Stretch 18 Pulgadas,Embalaje,95.0,400,3,5576,929.3333333333334,1647.3333333333333,0,1576,529720.0,149720.0,3.38,50.9,67.8,A,Saludable
+SKU-06,Charola Termoformada #4,Termoformado,3.9,10000,5,128496,21416.0,14540.5,0,11183,501134.4,43613.7,8.84,15.7,81.0,B,Saludable
+SKU-02,Tapa Rosca Seguridad 38mm,Cierres,1.15,25000,7,305472,50912.0,17725.5,27,9255,351292.8,10643.25,17.23,5.5,90.26,B,Quiebre Crítico
+SKU-04,Etiqueta Termoencogible Roll,Etiquetado,0.85,18000,6,240518,40086.333333333336,26404.666666666668,1,30685,204440.3,26082.25,9.11,23.0,95.64,C,Saludable
+SKU-08,Sello Garantía Térmico,Cierres,0.65,20000,6,254421,42403.5,31862.0,0,35425,165373.65,23026.25,7.99,25.1,100.0,C,Saludable

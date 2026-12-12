@@ -1,0 +1,9 @@
+id_sku,nombre_sku,familia,costo_std_unit,precio_venta_unit,stock_minimo,lead_time_dias,ciclo_std_min
+SKU-01,Envase PET 1L Industrial,Envases,4.2,7.5,12000,5,0.08
+SKU-02,Tapa Rosca Seguridad 38mm,Cierres,1.15,2.3,25000,7,0.04
+SKU-03,Caja Corrugada Exportación,Embalaje,14.5,24.0,4000,4,0.25
+SKU-04,Etiqueta Termoencogible Roll,Etiquetado,0.85,1.8,18000,6,0.03
+SKU-05,Bolsa Laminada 5kg,Empaque Flexible,6.4,11.2,9000,8,0.12
+SKU-06,Charola Termoformada #4,Termoformado,3.9,6.8,10000,5,0.1
+SKU-07,Película Stretch 18 Pulgadas,Embalaje,95.0,148.0,400,3,1.5
+SKU-08,Sello Garantía Térmico,Cierres,0.65,1.45,20000,6,0.02

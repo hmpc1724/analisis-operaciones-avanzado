@@ -1,0 +1,4 @@
+id_linea,nombre_linea,planta,capacidad_nominal_hr
+L1,Línea 1 - Envasado y Soplado,Planta Norte Guaymas,850
+L2,Línea 2 - Empaque y Embalaje,Planta Norte Guaymas,600
+L3,Línea 3 - Extrusión y Sellado,Planta Sur Empalme,720
